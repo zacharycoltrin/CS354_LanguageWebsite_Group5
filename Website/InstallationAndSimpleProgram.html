@@ -258,6 +258,11 @@
                 <li>A supported Windows, macOS, or Linux environment.</li>
                 <li><a href="https://www.haskell.org/ghcup/">GHCup</a>, the recommended Haskell toolchain installer.</li>
                 <li>GHC 9.10.3 for the included <code>LiquidTest</code> project.</li>
+                <li>
+                    The <a href="https://github.com/Z3Prover/z3/releases">Z3</a> SMT solver
+                    on your <code>PATH</code>. LiquidHaskell calls it to check every
+                    annotation, and the build fails without it.
+                </li>
             </ul>
         </section>
 
@@ -275,6 +280,13 @@
                     <pre><code>ghcup install ghc 9.10.3
 ghcup set ghc 9.10.3
 ghcup install cabal</code></pre>
+                </li>
+                <li>
+                    Install Z3 and check that it is on your <code>PATH</code>.
+                    On macOS, <code>brew install z3</code> works. On Windows, download
+                    a release from the Z3 GitHub page and add its <code>bin</code>
+                    folder to <code>PATH</code>. Then confirm it runs:
+                    <pre><code>z3 --version</code></pre>
                 </li>
                 <li>
                     From the repository's <code>LiquidTest</code> directory,

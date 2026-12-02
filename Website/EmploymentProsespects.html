@@ -21,6 +21,7 @@
                 <li><a href="#reality">Reality Check</a></li>
                 <li><a href="#break-in">Break In</a></li>
                 <li><a href="#sources">Sources</a></li>
+                <li><a href="index.html">Home</a></li>
                 </ul>
             </nav>
             </div>
@@ -42,9 +43,9 @@
                 <p>LiquidHaskell is not a standalone programming language. It is a <strong>formal program verifier for Haskell</strong>. You annotate ordinary Haskell code with <em>refinement types</em>: types that carry logical conditions, such as "a list that is never empty" or "an integer between 0 and 100." An SMT solver (usually Z3) then proves at compile time that the code meets those conditions.</p>
         <pre class="code"><code>{-@ type Percent = {v:Int | 0 &lt;= v &amp;&amp; v &lt;= 100} @-}
 
-        {-@ discount :: Percent -&gt; Int -&gt; Int @-}
-        discount :: Int -&gt; Int -&gt; Int
-        discount pct price = price - (price * pct) `div` 100</code></pre>
+{-@ discount :: Percent -&gt; Int -&gt; Int @-}
+discount :: Int -&gt; Int -&gt; Int
+discount pct price = price - (price * pct) `div` 100</code></pre>
                 <dl class="facts">
                 <div><dt>Created by</dt><dd>Niki Vazou, Eric Seidel &amp; Ranjit Jhala (UC San Diego), first released 2014</dd></div>
                 <div><dt>Latest stable release</dt><dd>0.9.14.1 (May 2026)</dd></div>

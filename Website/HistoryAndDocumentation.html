@@ -33,8 +33,9 @@
             <h2>History</h2>
             <p>
                 Developed by researchers at the University of California,
-                San Diego (UCSD), Liquid Haskell was first introduced in 2008
-                by Ranjit Jhala and his research team. The project aimed to bring the power of formal verification to Haskell,
+                San Diego (UCSD), Liquid Haskell builds on "liquid types" (Logically Qualified Data Types),
+                which Patrick Rondon, Ming Kawaguchi and Ranjit Jhala introduced in 2008 for OCaml.
+                Liquid Haskell itself was presented in 2014 by Niki Vazou, Eric Seidel, Ranjit Jhala and colleagues. The project aimed to bring the power of formal verification to Haskell,
                 allowing developers to prove properties about their programs and catch bugs at compile time. Haskell was first released in 1990,
                 and over the years, it has gained popularity for its strong type system, lazy evaluation, and functional programming paradigm.
                 When programmers started using Haskell for more complex applications, such as web development, data analysis, and concurrent programming, 
@@ -86,14 +87,14 @@
             <div class="code-example">
                 <h3>Regular Haskell</h3>
                 <pre><code>divide :: Int -> Int -> Int
-        divide x y = x `div` y</code></pre>
+divide x y = x `div` y</code></pre>
             </div>
 
             <div class="code-example">
                 <h3>Liquid Haskell</h3>
                 <pre><code>{-@ divide :: Int -> {v:Int | v /= 0} -> Int @-}
-        divide :: Int -> Int -> Int
-        divide x y = x `div` y</code></pre>
+divide :: Int -> Int -> Int
+divide x y = x `div` y</code></pre>
             </div>
 
             <p>
